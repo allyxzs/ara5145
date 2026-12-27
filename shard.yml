@@ -1,0 +1,10 @@
+name: ara5145
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Retrogaming Planner — Local retrogaming planner with goals, tasks, deadlines and on-device reminders (ARA 5145, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5145:
+    main: src/main.cr
